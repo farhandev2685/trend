@@ -1,0 +1,232 @@
+/* Music Section Component Styles */
+
+/* Remove underlines from all links */
+.musicSection a {
+  text-decoration: none !important;
+  color: inherit !important;
+}
+
+.musicSection a:hover {
+  text-decoration: none !important;
+}
+
+/* Section container */
+.musicSection {
+  min-height: 700px;
+}
+
+.musicContainer {
+  padding: 2rem 1rem 2.5rem; /* py-8 px-4 pb-10 */
+  margin: 0 auto;
+}
+
+@media (min-width: 640px) {
+  .musicContainer {
+    padding: 2rem 2rem 2.5rem; /* sm:p-8 pb-10 */
+  }
+}
+
+@media (min-width: 768px) {
+  .musicContainer {
+    padding: 3rem 3rem 2.5rem; /* md:p-12 pb-10 */
+  }
+}
+
+@media (min-width: 1024px) {
+  .musicContainer {
+    padding: 2rem 6rem 2.5rem; /* py-8 lg:px-24 pb-10 */
+  }
+}
+
+/* Header styling */
+.musicHeader {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+@media (min-width: 640px) {
+  .musicHeader {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0;
+  }
+}
+
+/* See More link styling */
+.seeMoreLink {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.link {
+  color: #000000 !important;
+  font-size: 1rem;
+  text-decoration: none !important;
+  transition: color 0.3s ease;
+}
+
+.link:hover {
+  color: #dc2626 !important;
+  text-decoration: none !important;
+}
+
+.line {
+  width: 23px;
+  height: 1.5px;
+  background-color: #000000;
+}
+
+/* Content layout */
+.musicContent {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  width: 100%;
+}
+
+@media (min-width: 1024px) {
+  .musicContent {
+    flex-direction: row;
+    gap: 0;
+  }
+}
+
+/* Featured post styling */
+.featuredPost {
+  width: 100%;
+}
+
+@media (min-width: 1024px) {
+  .featuredPost {
+    width: 50%;
+  }
+}
+
+.featuredImage {
+  height: 300px;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  transition: opacity 0.3s ease;
+}
+
+.featuredImage:hover {
+  opacity: 0.95;
+}
+
+@media (min-width: 1024px) {
+  .featuredImage {
+    height: 600px;
+  }
+}
+
+.featuredOverlay {
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.4);
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+
+.featuredTitle {
+  color: #ffffff;
+  font-size: 1.5rem;
+  font-weight: 400;
+  margin-bottom: 0.5rem;
+  line-height: 1.2;
+}
+
+.featuredDescription {
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+/* Regular posts styling */
+.regularPosts {
+  width: 100%;
+  height: auto;
+}
+
+@media (min-width: 1024px) {
+  .regularPosts {
+    width: 50%;
+    height: 600px;
+  }
+}
+
+.regularPost {
+  display: block;
+  text-decoration: none !important;
+  color: inherit !important;
+}
+
+.postBorder {
+  min-height: 200px;
+  padding: 1.5rem 0;
+}
+
+.postContent {
+  margin-bottom: 2rem;
+}
+
+@media (min-width: 1024px) {
+  .postContent {
+    padding-left: 2.5rem;
+  }
+}
+
+.postTag {
+  color: #000000;
+  font-weight: 400;
+  margin-bottom: 0.25rem;
+  font-size: 1rem;
+}
+
+.postDate {
+  color: #6b7280;
+  font-size: 0.875rem;
+  margin-bottom: 1rem;
+}
+
+.postTitle {
+  color: #000000;
+  font-weight: 400;
+  font-size: 1.125rem;
+  line-height: 1.4;
+  max-width: 100%;
+}
+
+@media (min-width: 1024px) {
+  .postTitle {
+    max-width: 316px;
+  }
+}
+
+/* Group hover - text changes when hovering over entire component */
+.regularPost:hover .postTitle {
+  color: #dc2626 !important;
+}
+
+/* Empty state styling */
+.postBorder:not(.regularPost) .postTitle {
+  color: #000000;
+}
+
+/* Responsive adjustments */
+@media (max-width: 1023px) {
+  .featuredImage {
+    min-height: 300px;
+  }
+  
+  .postBorder {
+    min-height: auto;
+  }
+}

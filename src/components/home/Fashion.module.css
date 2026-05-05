@@ -1,0 +1,217 @@
+/* Fashion Section Component Styles */
+
+/* Remove underlines from all links */
+.fashionSection a {
+  text-decoration: none !important;
+  color: inherit !important;
+}
+
+.fashionSection a:hover {
+  text-decoration: none !important;
+}
+
+/* Section container - Match PHP: px-4 py-8 lg:px-24 */
+.fashionSection {
+  width: 100%;
+  padding: 2rem 1rem; /* py-8 px-4 */
+  margin: 0 auto;
+}
+
+@media (min-width: 1024px) {
+  .fashionSection {
+    padding: 2rem 6rem; /* py-8 lg:px-24 */
+  }
+}
+
+/* Header styling */
+.fashionHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+/* See More link styling */
+.seeMoreLink {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #000000 !important;
+  font-size: 0.875rem;
+  font-weight: 500;
+  text-decoration: none !important;
+  transition: color 0.3s ease;
+}
+
+.seeMoreLink:hover {
+  color: #dc2626 !important;
+  text-decoration: none !important;
+}
+
+.arrowIcon {
+  width: 1rem;
+  height: 1rem;
+  transition: transform 0.3s ease;
+}
+
+.seeMoreLink:hover .arrowIcon {
+  transform: translateX(2px);
+}
+
+/* Articles grid */
+.articlesGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .articlesGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .articlesGrid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* Article card styling */
+.articleCard {
+  display: flex;
+  flex-direction: column;
+  text-decoration: none !important;
+  color: inherit !important;
+  transition: opacity 0.3s ease;
+}
+
+.articleCard:hover {
+  text-decoration: none !important;
+  color: inherit !important;
+  opacity: 0.9;
+}
+
+.articleContent {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+/* Image container */
+.imageContainer {
+  aspect-ratio: 16 / 9;
+  background-color: #e5e7eb;
+  margin-bottom: 1rem;
+  overflow: hidden;
+}
+
+.articleImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Article information */
+.articleInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.articleMeta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  font-size: 0.875rem;
+  color: #6b7280;
+}
+
+.articleTag {
+  text-transform: uppercase;
+  font-weight: 500;
+  color: #6b7280;
+}
+
+.articleDate {
+  color: #6b7280;
+  font-size: 0.875rem;
+}
+
+.articleTitle {
+  font-size: 1.125rem;
+  font-weight: 600;
+  line-height: 1.25;
+  color: #000000;
+  transition: color 0.3s ease;
+  margin: 0;
+}
+
+.articleTitle:hover {
+  color: #dc2626 !important;
+}
+
+/* Empty state styling */
+.emptyState {
+  grid-column: 1 / -1;
+  text-align: center;
+  padding: 2rem 0;
+  color: #6b7280;
+  font-size: 1rem;
+}
+
+/* Responsive adjustments */
+@media (max-width: 767px) {
+  .fashionHeader {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+  
+  .articleMeta {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.25rem;
+  }
+  
+  .articleTitle {
+    font-size: 1rem;
+  }
+}
+
+/* Loading and animation states */
+.articleCard {
+  animation: fadeInUp 0.6s ease-out;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Hover effects for better UX */
+.articleCard:hover .articleTitle {
+  color: #dc2626 !important;
+}
+
+.articleCard:hover .arrowIcon {
+  transform: translateX(2px);
+}
+
+/* Focus states for accessibility */
+.articleCard:focus-visible {
+  outline: 2px solid #dc2626;
+  outline-offset: 2px;
+}
+
+.seeMoreLink:focus-visible {
+  outline: 2px solid #dc2626;
+  outline-offset: 2px;
+}

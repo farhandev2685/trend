@@ -1,0 +1,178 @@
+/* Hero Component Styles */
+.heroSection a {
+  text-decoration: none !important;
+}
+
+.heroSection a:hover {
+  text-decoration: none !important;
+}
+
+.customPadding {   
+  padding-left: 36px;
+  padding-right: 36px;
+}
+
+@media (min-width: 1024px) {
+  .customPadding {
+    padding-left: 96px;
+    padding-right: 96px;
+  }
+}
+
+.customTextSize {
+  font-size: 36px;
+}
+
+@media (min-width: 1024px) {
+  .customTextSize {
+    font-size: 56px;
+  }
+}
+
+/* Date element styling - match PHP text-sm */
+.dateText {
+  font-size: 14px !important; /* text-sm = 14px */
+  font-weight: 300 !important; /* Lighter font weight */
+}
+
+/* Tablet-specific styling (768px - 1023px) */
+@media (min-width: 768px) and (max-width: 1023px) {
+  /* Tablet height - fixed to prevent changes */
+  .heroSectionMobile {
+    height: 80vh !important;
+  }
+  
+  /* Darker overlay for tablets */
+  .heroSectionMobile .heroOverlay {
+    background: rgba(0, 0, 0, 0.75) !important;
+  }
+  
+  /* Adjust text sizes for tablets */
+  .customTextSize {
+    font-size: 42px !important;
+  }
+  
+  /* Adjust padding for tablets */
+  .customPadding {
+    padding-left: 48px !important;
+    padding-right: 48px !important;
+  }
+  
+  /* Carousel adjustments for tablets - 50-50 grid layout */
+  .carouselCard {
+    padding: 15px 18px !important;
+    width: 100% !important;
+  }
+  
+  /* Ensure single row for all tablet sizes */
+  @media (min-width: 768px) and (max-width: 1023px) {
+    /* Force single row layout */
+    .grid {
+      display: grid !important;
+      grid-template-rows: 1fr !important; /* Only 1 row */
+      grid-auto-rows: 0 !important; /* Prevent additional rows */
+      overflow: hidden !important; /* Hide overflow */
+    }
+    
+    /* 2 columns for tablets */
+    .grid.md\:grid-cols-2 {
+      grid-template-columns: repeat(2, 1fr) !important;
+    }
+    
+    /* Hide cards beyond 2nd position */
+    .grid.md\:grid-cols-2 .carouselCard:nth-child(n+3) {
+      display: none !important;
+    }
+  }
+  
+  /* Ensure single row for all screen sizes */
+  .grid {
+    grid-auto-rows: 0 !important;
+    overflow: hidden !important;
+  }
+  
+  /* Force single row for mobile */
+  @media (max-width: 767px) {
+    .grid {
+      grid-template-rows: 1fr !important;
+    }
+  }
+  
+  /* Force single row for desktop */
+  @media (min-width: 1024px) {
+    .grid {
+      grid-template-rows: 1fr !important;
+    }
+  }
+  
+  /* Force single row for large desktop */
+  @media (min-width: 1280px) {
+    .grid {
+      grid-template-rows: 1fr !important;
+    }
+  }
+  
+  /* Carousel container for tablets */
+  .carouselCard .h-\[67px\] {
+    height: 60px !important;
+  }
+  
+  .carouselCard .w-\[66px\] {
+    width: 60px !important;
+  }
+  
+  /* Carousel title for tablets - match PHP */
+  .carouselTitle {
+    font-size: 0.875rem !important;
+    max-width: 189px !important;
+    line-height: 1.2 !important;
+  }
+  
+  /* Carousel brief for tablets - match PHP */
+  .text-\[\#C7C7C7\] {
+    font-size: 0.75rem !important;
+    line-height: 1.2 !important;
+  }
+}
+
+/* Mobile-specific styling */
+@media (max-width: 767px) {
+  /* Mobile height - fixed to match PHP version */
+  .heroSectionMobile {
+    height: 75vh !important;
+  }
+  
+  /* Darker overlay for mobile */
+  .heroSectionMobile .heroOverlay {
+    background: rgba(0, 0, 0, 0.80) !important;
+  }
+  
+  /* Ensure description text is white on mobile */
+  .heroDescription {
+    color: rgba(255, 255, 255, 0.9) !important;
+  }
+}
+
+/* Carousel card links */
+.carouselCard {
+  text-decoration: none !important;
+}
+
+.carouselCard:hover {
+  text-decoration: none !important;
+}
+
+/* Hero title styling - direct hover on text */
+.heroTitle {
+  transition: color 0.3s ease;
+  font-weight: 600;
+}
+
+.heroTitle:hover {
+  color: #dc2626 !important;
+}
+
+/* Carousel card group hover - text changes when hovering over entire card */
+.carouselCard:hover .carouselTitle {
+  color: #dc2626 !important;
+}

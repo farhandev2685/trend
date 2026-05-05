@@ -1,0 +1,577 @@
+/* Search Page Styles */
+
+.searchPage {
+  width: 100%;
+  background-color: #ffffff;
+}
+
+.searchContainer {
+  max-width: 64rem;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+/* Search Title */
+.searchTitle {
+  font-size: 2rem;
+  font-weight: 600;
+  text-align: center;
+  margin-bottom: 2rem;
+  color: #000000;
+}
+
+/* Search Form */
+.searchForm {
+  display: flex;
+  gap: 1rem;
+  max-width: 48rem;
+  margin: 0 auto 2rem;
+}
+
+.searchInput {
+  flex: 1;
+  padding: 0.75rem 1rem;
+  background-color: #ffffff;
+  border: 1px solid #d1d5db;
+  border-radius: 0.375rem;
+  color: #1f2937;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.searchInput:focus {
+  border-color: #9ca3af;
+  box-shadow: 0 0 0 3px rgba(156, 163, 175, 0.1);
+}
+
+.searchButton {
+  padding: 0.75rem 1.5rem;
+  background-color: #000000;
+  color: #ffffff;
+  border: none;
+  border-radius: 0.375rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.searchButton:hover {
+  background-color: #374151;
+}
+
+/* Results Count */
+.resultsCount {
+  color: #6b7280;
+  margin-bottom: 1.5rem;
+  font-size: 0.875rem;
+}
+
+/* Loading State */
+.loadingState {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem 0;
+  color: #6b7280;
+}
+
+.searching {
+  font-size: 1.125rem;
+  font-weight: 500;
+}
+
+/* Search Results */
+.searchResults {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.searchResultCard {
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 0.5rem;
+  overflow: hidden;
+  transition: box-shadow 0.2s ease;
+}
+
+.searchResultCard:hover {
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+.searchResultLink {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+}
+
+.resultContent {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  padding: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .resultContent {
+    grid-template-columns: 240px 1fr;
+    gap: 1.5rem;
+  }
+}
+
+/* Result Image */
+.resultImage {
+  position: relative;
+  height: 200px;
+  border-radius: 0.5rem;
+  overflow: hidden;
+}
+
+@media (min-width: 768px) {
+  .resultImage {
+    height: 160px;
+  }
+}
+
+.resultImageElement {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Result Info */
+.resultInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.resultMeta {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.resultDate {
+  font-size: 0.875rem;
+  color: #6b7280;
+}
+
+.resultTitle {
+  font-size: 1.25rem;
+  font-weight: 500;
+  line-height: 1.4;
+  color: #1f2937;
+  margin: 0;
+  display: -webkit-box;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.resultBrief {
+  font-size: 0.875rem;
+  color: #6b7280;
+  line-height: 1.5;
+  margin: 0;
+  display: -webkit-box;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* No Results State */
+.noResults {
+  text-align: center;
+  padding: 3rem 0;
+  background-color: #f9fafb;
+  border-radius: 0.5rem;
+  color: #6b7280;
+}
+
+.noResultsTitle {
+  font-size: 1.25rem;
+  font-weight: 500;
+  margin-bottom: 0.5rem;
+  color: #374151;
+}
+
+.noResultsMessage {
+  font-size: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.noResultsSuggestion {
+  font-size: 0.875rem;
+}
+
+/* Initial State */
+.initialState {
+  text-align: center;
+  padding: 3rem 0;
+  background-color: #f9fafb;
+  border-radius: 0.5rem;
+  color: #6b7280;
+}
+
+.initialStateTitle {
+  font-size: 1.25rem;
+  font-weight: 500;
+  margin-bottom: 0.5rem;
+  color: #374151;
+}
+
+.initialStateMessage {
+  font-size: 1rem;
+}
+
+/* Pagination */
+.pagination {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-top: 3rem;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+}
+
+.pageButton {
+  padding: 0.5rem 1rem;
+  background-color: #ffffff;
+  color: #1f2937;
+  border: 1px solid #d1d5db;
+  border-radius: 0.375rem;
+  font-size: 0.875rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  text-decoration: none;
+}
+
+.pageButton:hover {
+  background-color: #f3f4f6;
+}
+
+.activePage {
+  background-color: #000000;
+  color: #ffffff;
+  border-color: #000000;
+}
+
+.activePage:hover {
+  background-color: #000000;
+}
+
+.ellipsis {
+  padding: 0.5rem 1rem;
+  color: #6b7280;
+  font-size: 0.875rem;
+}
+
+/* Responsive Design */
+@media (max-width: 480px) {
+  .searchContainer {
+    padding: 0.75rem;
+  }
+  
+  .searchTitle {
+    font-size: 1.5rem;
+    margin-bottom: 1.5rem;
+  }
+  
+  .searchForm {
+    flex-direction: column;
+    max-width: 100%;
+    gap: 0.75rem;
+  }
+  
+  .searchInput {
+    width: 100%;
+    padding: 0.625rem 0.875rem;
+    font-size: 0.875rem;
+  }
+  
+  .searchButton {
+    width: 100%;
+    padding: 0.625rem 1.25rem;
+    font-size: 0.875rem;
+  }
+  
+  .resultsCount {
+    font-size: 0.75rem;
+    margin-bottom: 1rem;
+  }
+  
+  .resultContent {
+    gap: 0.75rem;
+    padding: 0.75rem;
+  }
+  
+  .resultImage {
+    height: 120px;
+    border-radius: 0.375rem;
+  }
+  
+  .resultInfo {
+    gap: 0.5rem;
+  }
+  
+  .resultTitle {
+    font-size: 1rem;
+    line-height: 1.3;
+  }
+  
+  .resultBrief {
+    font-size: 0.75rem;
+    line-height: 1.4;
+  }
+  
+  .resultDate {
+    font-size: 0.75rem;
+  }
+  
+  .noResults,
+  .initialState {
+    padding: 2rem 0.75rem;
+  }
+  
+  .noResultsTitle,
+  .initialStateTitle {
+    font-size: 1rem;
+  }
+  
+  .noResultsMessage,
+  .noResultsSuggestion,
+  .initialStateMessage {
+    font-size: 0.875rem;
+  }
+  
+  .pagination {
+    gap: 0.125rem;
+    margin-top: 1.5rem;
+    margin-bottom: 1rem;
+  }
+  
+  .pageButton {
+    padding: 0.3125rem 0.625rem;
+    font-size: 0.75rem;
+    min-width: 2rem;
+  }
+  
+  .ellipsis {
+    padding: 0.3125rem 0.5rem;
+    font-size: 0.75rem;
+  }
+}
+
+@media (min-width: 481px) and (max-width: 640px) {
+  .searchContainer {
+    padding: 1rem;
+  }
+  
+  .searchTitle {
+    font-size: 1.75rem;
+  }
+  
+  .searchForm {
+    flex-direction: column;
+    max-width: 100%;
+  }
+  
+  .searchInput {
+    width: 100%;
+  }
+  
+  .searchButton {
+    width: 100%;
+  }
+  
+  .resultContent {
+    gap: 1rem;
+    padding: 1rem;
+  }
+  
+  .resultImage {
+    height: 150px;
+  }
+  
+  .resultTitle {
+    font-size: 1.125rem;
+  }
+  
+  .resultBrief {
+    font-size: 0.8125rem;
+  }
+  
+  .pagination {
+    gap: 0.25rem;
+  }
+  
+  .pageButton {
+    padding: 0.375rem 0.75rem;
+    font-size: 0.8125rem;
+  }
+}
+
+@media (min-width: 641px) and (max-width: 768px) {
+  .searchContainer {
+    padding: 1.5rem;
+  }
+  
+  .searchTitle {
+    font-size: 1.875rem;
+  }
+  
+  .searchForm {
+    max-width: 42rem;
+  }
+  
+  .searchInput {
+    padding: 0.875rem 1rem;
+  }
+  
+  .searchButton {
+    padding: 0.875rem 1.75rem;
+  }
+  
+  .resultsCount {
+    font-size: 0.9375rem;
+  }
+  
+  .resultContent {
+    gap: 1.25rem;
+    padding: 1.25rem;
+  }
+  
+  .resultImage {
+    height: 180px;
+  }
+  
+  .resultTitle {
+    font-size: 1.1875rem;
+  }
+  
+  .resultBrief {
+    font-size: 0.875rem;
+  }
+  
+  .resultDate {
+    font-size: 0.875rem;
+  }
+  
+  .noResults,
+  .initialState {
+    padding: 2.5rem 1.5rem;
+  }
+  
+  .noResultsTitle,
+  .initialStateTitle {
+    font-size: 1.125rem;
+  }
+  
+  .pagination {
+    gap: 0.375rem;
+  }
+  
+  .pageButton {
+    padding: 0.5rem 1rem;
+    font-size: 0.875rem;
+  }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+  .searchContainer {
+    padding: 2rem;
+  }
+  
+  .searchTitle {
+    font-size: 2.125rem;
+  }
+  
+  .searchForm {
+    max-width: 44rem;
+  }
+  
+  .searchInput {
+    padding: 0.875rem 1.125rem;
+    font-size: 1rem;
+  }
+  
+  .searchButton {
+    padding: 0.875rem 2rem;
+    font-size: 1rem;
+  }
+  
+  .resultsCount {
+    font-size: 0.9375rem;
+  }
+  
+  .resultContent {
+    gap: 1.5rem;
+    padding: 1.5rem;
+  }
+  
+  .resultImage {
+    height: 200px;
+  }
+  
+  .resultTitle {
+    font-size: 1.25rem;
+  }
+  
+  .resultBrief {
+    font-size: 0.9375rem;
+  }
+  
+  .resultDate {
+    font-size: 0.875rem;
+  }
+  
+  .noResults,
+  .initialState {
+    padding: 3rem 2rem;
+  }
+  
+  .noResultsTitle,
+  .initialStateTitle {
+    font-size: 1.25rem;
+  }
+  
+  .pagination {
+    gap: 0.5rem;
+  }
+  
+  .pageButton {
+    padding: 0.625rem 1.25rem;
+    font-size: 0.9375rem;
+  }
+}
+
+/* Focus States */
+.searchInput:focus-visible {
+  outline: 2px solid #3b82f6;
+  outline-offset: 2px;
+}
+
+.searchButton:focus-visible {
+  outline: 2px solid #3b82f6;
+  outline-offset: 2px;
+}
+
+.pageButton:focus-visible {
+  outline: 2px solid #3b82f6;
+  outline-offset: 2px;
+}
+
+/* Remove underlines from links */
+.searchPage a {
+  text-decoration: none !important;
+}
+
+.searchPage a:hover {
+  text-decoration: none !important;
+}

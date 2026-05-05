@@ -1,0 +1,178 @@
+.aboutPage {
+  width: 100%;
+  background-color: #ffffff;
+}
+
+.aboutContainer {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+.aboutContent {
+  width: 100%;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 3rem 1.5rem;
+}
+
+/* Page Title */
+.pageTitle {
+  font-size: 2rem;
+  font-weight: 600;
+  text-align: center;
+  margin-bottom: 2rem;
+  color: #000000;
+}
+
+/* Content Card */
+.contentCard {
+  background-color: #ffffff;
+  padding: 1.5rem;
+  border-radius: 0.5rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  border: 1px solid #f3f4f6;
+}
+
+.prose {
+  max-width: none;
+  color: #374151;
+  line-height: 1.6;
+}
+
+.prose p {
+  margin-bottom: 1.5rem;
+  font-size: 1rem;
+}
+
+.prose h2 {
+  font-size: 1.5rem;
+  font-weight: 500;
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+  color: #000000;
+}
+
+.prose h3 {
+  font-size: 1.25rem;
+  font-weight: 500;
+  margin-top: 1.5rem;
+  margin-bottom: 0.75rem;
+  color: #000000;
+}
+
+.prose ul {
+  list-style: disc;
+  padding-left: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.prose li {
+  margin-bottom: 0.5rem;
+}
+
+.prose strong {
+  font-weight: 600;
+  color: #000000;
+}
+
+.prose a {
+  color: #2563eb;
+  text-decoration: underline;
+  transition: color 0.2s ease;
+}
+
+.prose a:hover {
+  color: #1d4ed8;
+}
+
+/* Contact Section */
+.contactSection {
+  margin-top: 2rem;
+}
+
+.contactLabel {
+  font-weight: 500;
+  margin-bottom: 0.25rem;
+  color: #000000;
+}
+
+.contactEmail {
+  color: #2563eb;
+  text-decoration: underline;
+  transition: color 0.2s ease;
+}
+
+.contactEmail:hover {
+  color: #1d4ed8;
+}
+
+/* Responsive Design */
+@media (max-width: 640px) {
+  .aboutContent {
+    padding: 2rem 1rem;
+  }
+  
+  .pageTitle {
+    font-size: 1.75rem;
+    margin-bottom: 1.5rem;
+  }
+  
+  .contentCard {
+    padding: 1rem;
+  }
+  
+  .prose {
+    font-size: 0.875rem;
+  }
+  
+  .prose h2 {
+    font-size: 1.375rem;
+  }
+  
+  .prose h3 {
+    font-size: 1.125rem;
+  }
+}
+
+@media (min-width: 641px) and (max-width: 768px) {
+  .aboutContent {
+    padding: 2.5rem 1.5rem;
+  }
+  
+  .pageTitle {
+    font-size: 1.875rem;
+  }
+  
+  .contentCard {
+    padding: 1.25rem;
+  }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+  .aboutContent {
+    padding: 3rem 2rem;
+  }
+  
+  .pageTitle {
+    font-size: 2.25rem;
+  }
+  
+  .prose {
+    font-size: 1.0625rem;
+  }
+}
+
+@media (min-width: 1025px) {
+  .aboutContent {
+    padding: 3rem 1.5rem;
+  }
+  
+  .pageTitle {
+    font-size: 2.5rem;
+  }
+  
+  .prose {
+    font-size: 1.125rem;
+  }
+}

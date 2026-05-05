@@ -1,0 +1,10 @@
+/* Header Component Styles */
+.navLink {
+  color: black !important;
+  text-decoration: none !important;
+  font-family: 'Kanit', sans-serif;
+}
+
+.navLink:hover {
+  color: #666 !important;
+}
